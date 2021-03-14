@@ -44,7 +44,7 @@ To begin using this API, you will need to register for an API Key. You can sign 
 ## OpenAPI Specification File
 
 You can view the full details of this API in the OpenAPI Specification file available here:
-<a href="v1/openapi.json">Open API specification file for the Document Library API</a>
+<a href="https://github.com/GSA/ag-api/blob/d3dfc078b0334b51b2775e3a4cd8bec2370fe864/v1/openapi.json">Open API specification file for the Document Library API</a>
 
 <p><small><a href="#">Back to top</a></small></p>
 
@@ -104,17 +104,25 @@ Note that it has the following properties:
 - `agency`: The name of the data point's agency
 - `type`: The type of document
 
-## Querying documents
+## Querying documents - API Calls
 
-Documents can be queried by substituting `<keyword>`  or '<document id>.
+Documents can be queried...
+
+{% include swagger-section-header-disable-try-it-out.html %}
+    url: "v1/openapi.yaml", 
+{% include swagger-section-footer-disable-try-it-out.html %}
 
 - https://hallways-staging.cap.gsa.gov/ag-app/docs/api/api-swagger.html#!/documents
 - https://hallways-staging.cap.gsa.gov/ag-app/docs/api/api-swagger.html#!/tag-groups
 - https://hallways-staging.cap.gsa.gov/ag-app/docs/api/api-swagger.html#!/search-documents
 
-## Filtering documents by parameters
+## Filtering/Sorting documents by parameters
 
-Documents can be queried by substituting 
+Documents can be queried by filtering/sorting ?filter[key]=value&sorted
+
+Ex. /documents?filter[id]=4138
+
+It will return document id 4138. In this case, it is also equivalent to /documents/4138
 
 ## HTTP Response Codes
 
