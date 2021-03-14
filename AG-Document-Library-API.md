@@ -1,6 +1,5 @@
----
-title: hallways.cap.gsa.gov Document Library API
-banner-heading: hallways.cap.gsa.gov Document Library API
+# AG Document Library API
+# hallways.cap.gsa.gov
 ---
 
 <!-- Alpha status alert -->
