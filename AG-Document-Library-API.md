@@ -96,7 +96,7 @@ They are returned as an array of JSON objects. Here is an example of one such ob
   }
 ```
 
-Note that is has the following properties:
+Note that it has the following properties:
 
 - `id`: The primary key of the data point
 - `title`: The name of the document
